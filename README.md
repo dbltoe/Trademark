@@ -270,6 +270,13 @@ Source, issues and releases are on GitHub (https://github.com/dbltoe/Trademark).
 
 As always, no warranty or guarantee is applied or implied. Always make backups before adding or editing any mod.
 
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
+
 ## Changelog
 
 See `CHANGELOG.md`. Version 2.0.2 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
