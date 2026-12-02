@@ -154,7 +154,7 @@ return [
         . $tmLinks,
     // Shown as the Author in Plugin Manager, and stored in
     // plugin_control.author / plugin_control_versions.author (varchar(64)).
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // ID from the Zen Cart Plugins Library: the "Trademark" listing at
     // https://www.zen-cart.com/downloads.php?do=file&id=2378
     //

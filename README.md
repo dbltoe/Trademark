@@ -1,6 +1,6 @@
 # Trademark
 
-Version 2.0.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 2.0.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Shows your trademark — your store name unless you say otherwise — in the navigation bar of every storefront page. No template file is changed.
 
