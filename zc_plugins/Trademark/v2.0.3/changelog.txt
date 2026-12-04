@@ -1,6 +1,14 @@
 Trademark -- changelog
 ======================
 
+v2.0.3
+------
+Released 2026-12-03.
+
+- Version number only. v2.0.3 is v2.0.2 under a new version number; no file
+  changes apart from the number. Nothing changes on the storefront, in the
+  admin or in the settings.
+
 v2.0.2
 ------
 Released 2026-12-02.

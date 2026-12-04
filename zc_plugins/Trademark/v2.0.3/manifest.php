@@ -143,7 +143,7 @@ $tmLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v2.0.2',
+    'pluginVersion' => 'v2.0.3',
     'pluginName' => $tmName,
     'pluginDescription' =>
         'Shows your trademark -- your store name unless you say otherwise -- in the '
