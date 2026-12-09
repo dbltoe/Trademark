@@ -1,6 +1,6 @@
 # Trademark
 
-Version 2.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 2.0.4 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Shows your trademark — your store name unless you say otherwise — in the navigation bar of every storefront page. No template file is changed.
 
@@ -36,7 +36,7 @@ Earlier versions of this mod did the job by replacing `tpl_header.php` in your t
 
 ## Installing
 
-1. Upload the `zc_plugins/Trademark/` directory from this package so it lands at `<your store>/zc_plugins/Trademark/v2.0.3/`. Nothing goes anywhere else.
+1. Upload the `zc_plugins/Trademark/` directory from this package so it lands at `<your store>/zc_plugins/Trademark/v2.0.4/`. Nothing goes anywhere else.
 2. In your admin, go to **Modules → Plugin Manager**, select **Trademark**, and click **Install**.
 3. Reload your storefront.
 
@@ -141,7 +141,7 @@ with `<sup class="tradeMarkSymbol">` inside it when a symbol is on. The capital 
 Color, size and weight come from the admin settings, written into the page as one inline rule. Everything else — the float, zero margin and padding, the tablet orientation rule — is in the plugin's stylesheet:
 
 ```
-zc_plugins/Trademark/v2.0.3/catalog/includes/templates/template_default/css/trademark.css
+zc_plugins/Trademark/v2.0.4/catalog/includes/templates/template_default/css/trademark.css
 ```
 
 Three ways to change it, in increasing order of commitment:
@@ -216,6 +216,8 @@ Removing the plugin itself later is a separate, simpler matter: see Uninstalling
 
 Your settings survive. The installer refreshes labels and help text to the current version but never touches a value you've set.
 
+**Version 2.0.4** fixes the plugin's name in Plugin Manager on Zen Cart v1.5.8, v2.0 and v2.1: it now says "Mod Not Turned On" while the plugin is switched off and drops the notice once it is on. Nothing changes on the storefront or in the settings.
+
 **Version 2.0.3** is v2.0.2 under a new version number. Nothing changes on the storefront, in the admin or in the settings.
 
 **Version 2.0.2** replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the storefront or in the settings.
@@ -281,7 +283,7 @@ This plugin is free. If it has saved you time or money, a donation is always wel
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 2.0.3 is v2.0.2 under a new version number; version 2.0.2 replaced readme.html with this guide, opened from the ReadMe button in Plugin Manager.
+See `CHANGELOG.md`. Version 2.0.4 fixes the plugin's name in Plugin Manager on Zen Cart v1.5.8, v2.0 and v2.1; version 2.0.3 is v2.0.2 under a new version number; version 2.0.2 replaced readme.html with this guide, opened from the ReadMe button in Plugin Manager.
 
 ## License
 

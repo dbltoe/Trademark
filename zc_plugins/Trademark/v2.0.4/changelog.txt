@@ -1,6 +1,19 @@
 Trademark -- changelog
 ======================
 
+v2.0.4
+------
+Released 2026-12-09. Plugin Manager only. Nothing changes on the storefront
+or in the settings.
+
+Fixed
+- On Zen Cart v1.5.8, v2.0 and v2.1 the plugin's name in Plugin Manager now
+  follows the "Enable Trademark?" setting: "Trademark - Mod Not Turned On"
+  while the plugin is installed but switched off, and plain "Trademark" once
+  it is on. Before, the name never changed on those releases, because the
+  check ran before Zen Cart had read the settings. v2.2 and later were not
+  affected.
+
 v2.0.3
 ------
 Released 2026-12-03.

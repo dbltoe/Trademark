@@ -16,7 +16,7 @@ zc_plugins/Trademark/
 Upload it so it lands at:
 
 ```
-<your store root>/zc_plugins/Trademark/v2.0.3/
+<your store root>/zc_plugins/Trademark/v2.0.4/
 ```
 
 That directory should contain `manifest.php`, `README.md`, `changelog.txt`,
@@ -207,7 +207,7 @@ Mobile Header Bar?** are `true`.
 View source and check this URL loads:
 
 ```
-zc_plugins/Trademark/v2.0.3/catalog/includes/templates/template_default/css/trademark.css
+zc_plugins/Trademark/v2.0.4/catalog/includes/templates/template_default/css/trademark.css
 ```
 
 Zen Cart's shipped `zc_plugins/.htaccess` denies everything then explicitly

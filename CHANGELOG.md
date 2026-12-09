@@ -3,6 +3,25 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [2.0.4] — 2026-12-09
+
+Plugin Manager only. Nothing changes on the storefront or in the settings.
+
+### Fixed
+
+- **The plugin's name in Plugin Manager follows the setting on v1.5.8, v2.0
+  and v2.1.** The name reads "Trademark - Mod Not Turned On" while the plugin
+  is installed but *Enable Trademark?* is off, and plain "Trademark" once it
+  is on. Before, the name never changed on those releases: the check lived in
+  an admin `extra_functions` file, which Zen Cart v1.5.8 through v2.3 load
+  before the settings are read, so it never saw the setting. It is now an
+  admin observer (`admin/includes/classes/observers/auto.trademark_admin.php`),
+  which every supported release builds after the settings are read. v2.2 and
+  later were not affected, because they refresh the name by themselves.
+
+Upgrading: put the v2.0.4 folder beside the old one and click **Upgrade** in
+Admin > Modules > Plugin Manager. Your settings are kept.
+
 ## [2.0.3] — 2026-12-03
 
 ### Changed
@@ -104,6 +123,7 @@ File-based mod: replacement `tpl_header.php` for responsive_classic on Zen Cart
 1.5.7d, 1.5.8a and 2.0.0, plus instructions for editing ZCA Bootstrap's header
 by hand. Superseded by 2.0.0.
 
+[2.0.4]: https://github.com/dbltoe/Trademark/releases/tag/2.0.4
 [2.0.3]: https://github.com/dbltoe/Trademark/releases/tag/2.0.3
 [2.0.2]: https://github.com/dbltoe/Trademark/releases/tag/2.0.2
 [2.0.1]: https://github.com/dbltoe/Trademark/releases/tag/2.0.1

@@ -191,10 +191,16 @@ supported release (v1.5.8's install SQL sets it on 73 rows).
 every scan on v2.2+ (`upsertMany()`), but on v1.5.8/v2.0/v2.1 it calls
 Eloquent's `upsert($values, ['id'], ['infs'])`, which rewrites only `infs`. So
 the *Mod Not Turned On* notice in the name would freeze on those releases. The
-plugin's `admin/includes/functions/extra_functions/trademark_admin.php`, which
-every release loads on every admin page, corrects the stored name on the Plugin
+plugin's admin observer, `admin/includes/classes/observers/auto.trademark_admin.php`,
+corrects the stored name on the Plugin
 Manager page when it disagrees with `TRADEMARK_STATUS`, and the uninstaller puts
-the plain name back. `pluginDescription` has the same problem: its Settings
+the plain name back. It is an observer and not an `extra_functions` file
+because v1.5.8 through v2.3 load a plugin's admin `extra_functions` in
+`application_bootstrap.php`, before `init_db_config_read.php` has defined the
+configuration constants, so a check there never sees `TRADEMARK_STATUS` (that
+was the fault in v2.0.3 and earlier). `init_observers.php` builds admin
+observers after the configuration is read, on every supported release.
+`pluginDescription` has the same problem: its Settings
 button depends on whether the plugin is installed, so the installer saves the
 description again at Install, Upgrade and Uninstall.
 
