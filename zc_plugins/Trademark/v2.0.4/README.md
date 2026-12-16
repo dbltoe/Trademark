@@ -99,7 +99,7 @@ This is the same markup in the v1.5.8, v2.0, v2.1, v2.2, v2.3 and v3.0 templates
 
 ### ZCA Bootstrap
 
-The mark becomes the first item inside the header `<nav class="navbar ...">`, ahead of the menu toggler and the menu itself. On a desktop that reads *Stoke & Trent Kayaks  Home  Log In ...*; on a phone it's the name at the left and the toggler at the right. That's the same spot the old hand-edit instructions put it. Bootstrap versions 3.3.0 through 3.8.0 all open the navbar the same way.
+The mark becomes the first item inside the header `<nav class="navbar ...">`, ahead of the menu toggler and the menu itself. On a desktop that reads *Stoke & Trent Kayaks  Home  Log In ...*; on a phone it's the name at the left and the toggler at the right. That's the same spot the old hand-edit instructions put it. Bootstrap versions 3.3.0 through 3.8.1 all open the navbar the same way.
 
 ### A clone of either
 
@@ -262,7 +262,7 @@ Browsers cache the stylesheet for up to an hour. A hard reload (Ctrl+F5) clears 
 | --- | --- |
 | Zen Cart | v1.5.8 through v3.0.0-dev, one codebase, verified against all six release branches |
 | PHP | 7.4 through 8.5 |
-| Templates | responsive_classic and ZCA Bootstrap 3.3.0–3.8.0 out of the box, and clones of either; anything else through the custom anchor |
+| Templates | responsive_classic and ZCA Bootstrap 3.3.0–3.8.1 out of the box, and clones of either; anything else through the custom anchor |
 | Database | Twelve rows in `configuration` and one group. No tables of its own. |
 | Assets | One stylesheet, served from the plugin directory. No JavaScript, no CDN, no external services. |
 
