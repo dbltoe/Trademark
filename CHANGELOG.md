@@ -3,6 +3,19 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [2.0.5] — 2026-12-20
+
+Nothing changes on the storefront or in the settings.
+
+### Changed
+
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+- The guide (README.md) gives the ZCA Bootstrap range as 3.3.0 through 3.8.1;
+  it said 3.8.0.
+
+Upgrading: put the v2.0.5 folder beside the old one and click **Upgrade** in
+Admin > Modules > Plugin Manager. Your settings are kept.
+
 ## [2.0.4] — 2026-12-09
 
 Plugin Manager only. Nothing changes on the storefront or in the settings.
@@ -123,6 +136,7 @@ File-based mod: replacement `tpl_header.php` for responsive_classic on Zen Cart
 1.5.7d, 1.5.8a and 2.0.0, plus instructions for editing ZCA Bootstrap's header
 by hand. Superseded by 2.0.0.
 
+[2.0.5]: https://github.com/dbltoe/Trademark/releases/tag/2.0.5
 [2.0.4]: https://github.com/dbltoe/Trademark/releases/tag/2.0.4
 [2.0.3]: https://github.com/dbltoe/Trademark/releases/tag/2.0.3
 [2.0.2]: https://github.com/dbltoe/Trademark/releases/tag/2.0.2

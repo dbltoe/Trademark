@@ -143,7 +143,7 @@ $tmLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v2.0.4',
+    'pluginVersion' => 'v2.0.5',
     'pluginName' => $tmName,
     'pluginDescription' =>
         'Shows your trademark -- your store name unless you say otherwise -- in the '
@@ -163,7 +163,7 @@ return [
     // v1.5.8/v2.0/v2.1 the column is written only by the INSERT that first
     // creates the row, so it has to be right the first time a store installs.
     'pluginId' => 2378,
-    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.0.1', 'v2.0.2', 'v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $tmGithubUrl,
     'pluginGroups' => [],

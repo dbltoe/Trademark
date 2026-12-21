@@ -1,6 +1,14 @@
 Trademark -- changelog
 ======================
 
+v2.0.5
+------
+Released 2026-12-20. Nothing changes on the storefront or in the settings.
+
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+- The guide (README.md) gives the ZCA Bootstrap range as 3.3.0 through 3.8.1;
+  it said 3.8.0.
+
 v2.0.4
 ------
 Released 2026-12-09. Plugin Manager only. Nothing changes on the storefront
